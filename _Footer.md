@@ -1,0 +1,1 @@
+2023 - Todos os direitos reservados - E-Vendas Marketing Digital Ltda
